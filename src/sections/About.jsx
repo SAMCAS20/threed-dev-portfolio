@@ -4,7 +4,7 @@ import { OrbitControls } from "@react-three/drei";
 import TitleHeader from "../components/TitleHeader";
 import GradientSpheres from "../components/GradientSpheres";
 import { bentoSocialLinks } from "../constants";
-import { Alien } from "../components/models/Alien";
+import { Robot } from "../components/models/Robot";
 
 const About = () => {
   return (
@@ -42,14 +42,14 @@ const About = () => {
               </div>
             </div>
             <div className="md:col-span-5 col-span-12 row-span-5">
-              <div className="bg-[#C8D751] hover:cursor-grab rounded-2xl w-full md:h-full h-60">
+              <div className="bg-gradient-to-b from-[#0f2027] via-[#203a43] to-[#2c5364] hover:cursor-grab rounded-2xl w-full md:h-full h-60">
                 <div className="w-full h-full">
                   <Canvas>
                     <ambientLight />
                     <OrbitControls enableZoom={false} />
-                    <Alien
-                      scale={2}
-                      position={[0, -5.5, 0]}
+                    <Robot 
+                      scale={7}
+                      position={[0, -3, 0]}
                       rotation={[0, -0.5, 0]}
                     />
                   </Canvas>
